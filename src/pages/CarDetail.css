@@ -1,0 +1,94 @@
+.car-detail-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.back-btn {
+    margin-bottom: 20px !important;
+    text-transform: none !important;
+    font-weight: 600 !important;
+}
+
+.car-detail-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.car-detail-img-box {
+    flex: 1;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.detail-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.detail-img:hover {
+    transform: scale(1.03);
+}
+
+.car-detail-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.detail-badge {
+    display: inline-block;
+    background-color: #e3f2fd;
+    color: #1976d2;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    width: fit-content;
+}
+
+.car-detail-info h1 {
+    font-size: 32px;
+    color: #333;
+    margin: 0;
+}
+
+.detail-price {
+    font-size: 26px;
+    color: #1976d2;
+    font-weight: 700;
+    margin: 0;
+}
+
+.detail-desc {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 10px 0 20px 0;
+}
+
+.buy-btn {
+    width: fit-content;
+    padding: 10px 30px !important;
+    font-weight: bold !important;
+    border-radius: 8px !important;
+    text-transform: none !important;
+}
+
+/* Responsive design for mobile screens */
+@media (max-width: 768px) {
+    .car-detail-content {
+        flex-direction: column;
+        padding: 20px;
+    }
+}
